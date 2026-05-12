@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Marei Esthetic</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <div class="loader" id="loader"><div class="loader-mark"><span>M</span><span>A</span><span>R</span><span>E</span><span>I</span></div></div>
+
+  <header class="nav" id="nav" data-testid="main-nav">
+    <a href="index.html" class="nav-brand"><img src="assets/logo.png" alt="Marei Esthetic" /><span class="brand-text"><span class="brand-name">Marei</span><span class="brand-sub">Esthetic</span></span></a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+    <a href="appointment.html" class="btn btn-primary nav-cta">Book Now<i class="fa-solid fa-arrow-right"></i></a>
+    <button class="nav-toggle" id="navToggle"><i class="fa-solid fa-bars"></i></button>
+  </header>
+
+  <section class="page-hero" data-testid="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="container">
+      <div class="reveal">
+        <span class="kicker">Contact Us</span>
+        <h1 class="page-title">Let's <em>connect</em>.</h1>
+        <p class="page-lead">Reach out to schedule your appointment or ask about our services.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-cards-section" data-testid="contact-cards">
+    <div class="container contact-cards">
+      <div class="contact-card tilt reveal" data-testid="contact-call">
+        <i class="fa-solid fa-phone"></i>
+        <h3>Call Us</h3>
+        <p>Speak directly with our team</p>
+        <a href="tel:044200757" class="contact-link">044 200 757</a>
+      </div>
+      <div class="contact-card tilt reveal" data-testid="contact-email">
+        <i class="fa-solid fa-envelope"></i>
+        <h3>Email Us</h3>
+        <p>Send us your questions</p>
+        <a href="mailto:info@mareiesthetic.com" class="contact-link">info@mareiesthetic.com</a>
+      </div>
+      <div class="contact-card tilt reveal" data-testid="contact-hours">
+        <i class="fa-solid fa-clock"></i>
+        <h3>Working Hours</h3>
+        <p>Mon – Fri: 9:00 – 18:00</p>
+        <p>Sat: 9:00 – 16:00</p>
+        <p>Sun: Closed</p>
+      </div>
+      <div class="contact-card tilt reveal" data-testid="contact-location">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Visit Us</h3>
+        <p>Rr. Adrian Krasniqi 43</p>
+        <p>Prishtina 10000, Kosovo</p>
+        <a href="appointment.html" class="contact-link">View on map →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-form-section" data-testid="contact-form-section">
+    <div class="container contact-form-grid">
+      <div class="reveal">
+        <span class="kicker">Send a message</span>
+        <h2>We'd love to <em>hear</em> from you.</h2>
+        <p>Have a question about our services? Want a custom quote? Drop us a line — we typically reply within one business day.</p>
+        <div class="contact-actions">
+          <a href="https://wa.me/38344200757?text=Hello%20Marei%20Esthetic%2C%20I'd%20like%20to%20ask%20about%20your%20services." class="btn btn-primary" data-testid="contact-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+          <a href="tel:044200757" class="btn btn-outline" data-testid="contact-call-btn"><i class="fa-solid fa-phone"></i> Call Now</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" data-testid="contact-form">
+        <div class="field">
+          <label>Full Name</label>
+          <input type="text" id="cName" required placeholder="Your name" data-testid="contact-name" />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" id="cEmail" required placeholder="you@example.com" data-testid="contact-email-input" />
+        </div>
+        <div class="field">
+          <label>Subject</label>
+          <input type="text" id="cSubject" required placeholder="How can we help?" data-testid="contact-subject" />
+        </div>
+        <div class="field">
+          <label>Message</label>
+          <textarea id="cMessage" rows="5" required placeholder="Tell us a little more..." data-testid="contact-message"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg" data-testid="contact-submit">Send via Email <i class="fa-solid fa-paper-plane"></i></button>
+          <button type="button" class="btn btn-outline btn-lg" id="contactWhatsappBtn" data-testid="contact-send-whatsapp">Send via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+        </div>
+        <p class="form-note" id="contactNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer" data-testid="main-footer">
+    <div class="container footer-grid">
+      <div class="foot-col"><div class="foot-brand"><img src="assets/logo.png" alt="Marei Esthetic" /><strong>Marei Esthetic</strong></div><p>Premium beauty and wellness in the heart of Prishtina, Kosovo. Established 2024.</p></div>
+      <div class="foot-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="appointment.html">Book Appointment</a></div>
+      <div class="foot-col"><h4>Contact</h4><a href="tel:044200757"><i class="fa-solid fa-phone"></i> 044 200 757</a><a href="mailto:info@mareiesthetic.com"><i class="fa-solid fa-envelope"></i> info@mareiesthetic.com</a><p><i class="fa-solid fa-location-dot"></i> Rr. Adrian Krasniqi 43<br/>Prishtina 10000, Kosovo</p></div>
+      <div class="foot-col"><h4>Hours</h4><p>Mon – Fri: 9:00 – 18:00<br/>Sat: 9:00 – 16:00<br/>Sun: Closed</p><div class="socials"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a><a href="https://wa.me/38344200757"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+    </div>
+    <div class="container foot-bottom"><span>© 2024 Marei Esthetic. All rights reserved.</span><span>Premium beauty services in Prishtina, Kosovo.</span></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
